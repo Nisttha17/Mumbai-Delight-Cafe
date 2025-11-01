@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Mumbai Delight Cafe - Menu</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+    <style>
+      .navbar-brand {
+        width: 100px;
+        display: inline-block;
+        text-align: center;
+      }
+
+      .golden-line-logo {
+        border: 0;
+        border-top: 2px solid #dda15e;
+        width: 100%;
+        margin: 2px 0; /* Added consistent margin */
+      }
+
+      .golden-color {
+        color: #dda15e;
+      }
+
+      /* New hero section styles */
+      .hero-section {
+        background: linear-gradient(
+            rgba(62, 39, 35, 0.7),
+            rgba(62, 39, 35, 0.7)
+          ),
+          url("https://images.unsplash.com/photo-1554118811-1e0d58224f24?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80");
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        min-height: 70vh;
+      }
+
+      .hero-content {
+        backdrop-filter: blur(2px);
+        border-radius: 15px;
+        padding: 2rem;
+      }
+
+      .hero-icon {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+        color: #dda15e;
+      }
+
+      .menu-highlight {
+        border-left: 4px solid #dda15e;
+        padding-left: 15px;
+      }
+    </style>
+  </head>
+
+  <body class="bg-light">
+    <!-- Navigation -->
+    <header>
+      <nav
+        class="navbar navbar-expand-lg navbar-dark py-2"
+        style="background-color: #3e2723"
+      >
+        <div class="container">
+          <a class="navbar-brand py-1" href="#">
+            <!-- Added py-1 -->
+            <span class="golden-color"><b>Mumbai</b></span>
+            <hr class="golden-line-logo" />
+            <span class="golden-color">Delight Cafe</span>
+          </a>
+          <button
+            class="navbar-toggler py-1"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <div class="navbar-nav ms-auto">
+              <a class="nav-link py-2" href="home.html">Home</a>
+              <!-- Added py-2 -->
+              <a class="nav-link py-2" href="about.html">About Us</a>
+              <!-- Added py-2 -->
+              <a class="nav-link active py-2" href="menu.html">Menu</a>
+              <!-- Added py-2 -->
+              <a class="nav-link py-2" href="contact.html">Contact</a>
+              <!-- Added py-2 -->
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="pt-0">
+      <!-- Hero Section - Redesigned -->
+      <!-- Hero Section -->
+
+      <section
+        class="hero-section d-flex align-items-center justify-content-center text-white"
+      >
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-lg-8 mx-auto text-center">
+              <div class="hero-content">
+                <div class="hero-icon">
+                  <i class="fas fa-utensils"></i>
+                </div>
+                <h1 class="display-4 fw-bold mb-3">Our Delicious Menu</h1>
+                <p class="fs-5 mb-4">
+                  Experience the authentic flavors of Mumbai with our carefully
+                  crafted dishes, prepared with traditional recipes and the
+                  freshest ingredients.
+                </p>
+                <!-- Explore Menu Button -->
+                <div class="mt-4">
+                  <button
+                    class="btn btn-warning btn-lg px-4"
+                    id="exploreMenuBtn"
+                  >
+                    <i class="fas fa-utensils me-2"></i>Explore Menu
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Today's Special Section -->
+      <section class="py-5 bg-white">
+        <div class="container">
+          <div class="text-center mb-5">
+            <h1 class="display-5 fw-bold text-dark mb-3">Today's Special</h1>
+            <p class="fs-6 text-muted mx-auto" style="max-width: 600px">
+              A unique blend of fresh flavors, crafted to delight your taste
+              buds!
+            </p>
+            <div
+              class="border-bottom border-warning border-3 mx-auto"
+              style="width: 80px"
+            ></div>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="card border-0 shadow-sm h-100">
+                <div class="overflow-hidden" style="height: 250px">
+                  <img
+                    src="french-toast.webp"
+                    alt="French Toast"
+                    class="w-100 h-100 object-fit-cover"
+                  />
+                </div>
+                <div class="card-body text-center p-4">
+                  <h3 class="fw-bold text-dark mb-2">French Toast</h3>
+                  <div class="text-warning mb-3">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                  </div>
+                  <span class="badge bg-warning text-dark fs-6 px-3 py-2"
+                    >₹ 180</span
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card border-0 shadow-sm h-100">
+                <div class="overflow-hidden" style="height: 250px">
+                  <img
+                    src="spring-rolls.jpeg"
+                    class="w-100 h-100 object-fit-cover"
+                  />
+                </div>
+                <div class="card-body text-center p-4">
+                  <h3 class="fw-bold text-dark mb-2">Spring Rolls</h3>
+                  <div class="text-warning mb-3">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                  </div>
+                  <span class="badge bg-warning text-dark fs-6 px-3 py-2"
+                    >₹ 220</span
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card border-0 shadow-sm h-100">
+                <div class="overflow-hidden" style="height: 250px">
+                  <img
+                    src="red-velevet-milkshake.jpg"
+                    alt="Red Velvet Milkshake"
+                    class="w-100 h-100 object-fit-cover"
+                  />
+                </div>
+                <div class="card-body text-center p-4">
+                  <h3 class="fw-bold text-dark mb-2">Red Velvet Milkshake</h3>
+                  <div class="text-warning mb-3">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                  </div>
+                  <span class="badge bg-warning text-dark fs-6 px-3 py-2"
+                    >₹ 250</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Menu Section - Added ID for navigation -->
+      <section class="py-5" id="menu-section">
+        <div class="container">
+          <h2 class="text-center fw-bold display-5 mb-4">Menu</h2>
+
+          <!-- Category Buttons -->
+          <div
+            class="d-flex flex-wrap justify-content-center gap-2 mb-5"
+            id="categoryButtons"
+          >
+            <button
+              class="btn btn-warning rounded-pill px-3 category-btn active"
+              data-category="tea"
+            >
+              Tea
+            </button>
+            <button
+              class="btn btn-outline-warning rounded-pill px-3 category-btn"
+              data-category="coffees"
+            >
+              Coffees
+            </button>
+            <button
+              class="btn btn-outline-warning rounded-pill px-3 category-btn"
+              data-category="sandwich"
+            >
+              Sandwich
+            </button>
+            <button
+              class="btn btn-outline-warning rounded-pill px-3 category-btn"
+              data-category="pizzas"
+            >
+              Pizzas
+            </button>
+            <button
+              class="btn btn-outline-warning rounded-pill px-3 category-btn"
+              data-category="burger"
+            >
+              Burger
+            </button>
+            <button
+              class="btn btn-outline-warning rounded-pill px-3 category-btn"
+              data-category="pastas"
+            >
+              Pastas
+            </button>
+            <button
+              class="btn btn-outline-warning rounded-pill px-3 category-btn"
+              data-category="mains"
+            >
+              Mains
+            </button>
+            <button
+              class="btn btn-outline-warning rounded-pill px-3 category-btn"
+              data-category="juices"
+            >
+              Juices
+            </button>
+            <button
+              class="btn btn-outline-warning rounded-pill px-3 category-btn"
+              data-category="smoothies"
+            >
+              Smoothies
+            </button>
+            <button
+              class="btn btn-outline-warning rounded-pill px-3 category-btn"
+              data-category="desserts"
+            >
+              Desserts
+            </button>
+          </div>
+
+          <!-- Tea Section -->
+          <div
+            class="bg-warning bg-opacity-10 py-5 rounded menu-section"
+            id="tea-section"
+            style="display: none"
+          >
+            <div class="container">
+              <h2 class="text-center fw-bold mb-3">Tea</h2>
+              <p class="text-center text-muted mb-5">
+                <strong>Comfort in every cup, steeped to perfection</strong>
+              </p>
+              <div class="row justify-content-center">
+                <div class="col-md-5">
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Masala Chai</div>
+                    <span class="text-warning fw-bold">₹ 60</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Green Tea</div>
+                    <span class="text-warning fw-bold">₹ 80</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Herbal Tea</div>
+                    <span class="text-warning fw-bold">₹ 70</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Assam Black Tea</div>
+                    <span class="text-warning fw-bold">₹ 70</span>
+                  </div>
+                </div>
+                <div class="col-md-5">
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Lemon Tea</div>
+                    <span class="text-warning fw-bold">₹ 90</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Black Tea</div>
+                    <span class="text-warning fw-bold">₹ 60</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Oolong Tea</div>
+                    <span class="text-warning fw-bold">₹ 100</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Darjeeling Tea</div>
+                    <span class="text-warning fw-bold">₹ 120</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Coffees Section -->
+          <div
+            class="bg-warning bg-opacity-10 py-5 rounded menu-section"
+            id="coffees-section"
+          >
+            <div class="container">
+              <h2 class="text-center fw-bold mb-3">Coffees</h2>
+              <p class="text-center text-muted mb-5">
+                <strong>Rich and aromatic coffee blends</strong>
+              </p>
+              <div class="row justify-content-center">
+                <div class="col-md-5">
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Café Latte</div>
+                    <span class="text-warning fw-bold">₹ 180</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Cappuccino</div>
+                    <span class="text-warning fw-bold">₹ 160</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Americano</div>
+                    <span class="text-warning fw-bold">₹ 140</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Flat White</div>
+                    <span class="text-warning fw-bold">₹ 170</span>
+                  </div>
+                </div>
+                <div class="col-md-5">
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Espresso</div>
+                    <span class="text-warning fw-bold">₹ 100</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Mocha</div>
+                    <span class="text-warning fw-bold">₹ 200</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Macchiato</div>
+                    <span class="text-warning fw-bold">₹ 150</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Cold Brew</div>
+                    <span class="text-warning fw-bold">₹ 160</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sandwich Section -->
+          <div
+            class="bg-warning bg-opacity-10 py-5 rounded menu-section"
+            id="sandwich-section"
+            style="display: none"
+          >
+            <div class="container">
+              <h2 class="text-center fw-bold mb-3">Sandwiches</h2>
+              <p class="text-center text-muted mb-5">
+                <strong>Freshly made delicious sandwiches</strong>
+              </p>
+              <div class="row justify-content-center">
+                <div class="col-md-5">
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Veg Club Sandwich</div>
+                    <span class="text-warning fw-bold">₹ 220</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Paneer Tikka Sandwich</div>
+                    <span class="text-warning fw-bold">₹ 240</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Grilled Cheese Sandwich</div>
+                    <span class="text-warning fw-bold">₹ 180</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Mexican Grill Sandwich</div>
+                    <span class="text-warning fw-bold">₹ 260</span>
+                  </div>
+                </div>
+                <div class="col-md-5">
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Veggie Delight Sandwich</div>
+                    <span class="text-warning fw-bold">₹ 200</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Bombay Grilled Sandwich</div>
+                    <span class="text-warning fw-bold">₹ 190</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Italian Sub Sandwich</div>
+                    <span class="text-warning fw-bold">₹ 280</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Avocado Toast Sandwich</div>
+                    <span class="text-warning fw-bold">₹ 270</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pizzas Section -->
+          <div
+            class="bg-warning bg-opacity-10 py-5 rounded menu-section"
+            id="pizzas-section"
+            style="display: none"
+          >
+            <div class="container">
+              <h2 class="text-center fw-bold mb-3">Pizzas</h2>
+              <p class="text-center text-muted mb-5">
+                <strong>Freshly baked wood-fired pizzas</strong>
+              </p>
+              <div class="row justify-content-center">
+                <div class="col-md-5">
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Margherita Pizza</div>
+                    <span class="text-warning fw-bold">₹ 320</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Veg Supreme Pizza</div>
+                    <span class="text-warning fw-bold">₹ 380</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Farmhouse Pizza</div>
+                    <span class="text-warning fw-bold">₹ 360</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Double Cheese Pizza</div>
+                    <span class="text-warning fw-bold">₹ 400</span>
+                  </div>
+                </div>
+                <div class="col-md-5">
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Paneer Tikka Pizza</div>
+                    <span class="text-warning fw-bold">₹ 420</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Mexican Pizza</div>
+                    <span class="text-warning fw-bold">₹ 390</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>BBQ Veg Pizza</div>
+                    <span class="text-warning fw-bold">₹ 410</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Golden Corn Pizza</div>
+                    <span class="text-warning fw-bold">₹ 350</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Burger Section -->
+          <div
+            class="bg-warning bg-opacity-10 py-5 rounded menu-section"
+            id="burger-section"
+            style="display: none"
+          >
+            <div class="container">
+              <h2 class="text-center fw-bold mb-3">Burgers</h2>
+              <p class="text-center text-muted mb-5">
+                <strong>Juicy and flavorful burgers</strong>
+              </p>
+              <div class="row justify-content-center">
+                <div class="col-md-5">
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Classic Veg Burger</div>
+                    <span class="text-warning fw-bold">₹ 180</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Paneer Burger</div>
+                    <span class="text-warning fw-bold">₹ 220</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Spicy Aloo Burger</div>
+                    <span class="text-warning fw-bold">₹ 160</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Mushroom Burger</div>
+                    <span class="text-warning fw-bold">₹ 240</span>
+                  </div>
+                </div>
+                <div class="col-md-5">
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Mexican Burger</div>
+                    <span class="text-warning fw-bold">₹ 240</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Cheese Lover Burger</div>
+                    <span class="text-warning fw-bold">₹ 260</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>BBQ Veg Burger</div>
+                    <span class="text-warning fw-bold">₹ 230</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Italian Herb Burger</div>
+                    <span class="text-warning fw-bold">₹ 250</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pastas Section -->
+          <div
+            class="bg-warning bg-opacity-10 py-5 rounded menu-section"
+            id="pastas-section"
+            style="display: none"
+          >
+            <div class="container">
+              <h2 class="text-center fw-bold mb-3">Pastas</h2>
+              <p class="text-center text-muted mb-5">
+                <strong>Italian classics with Indian twist</strong>
+              </p>
+              <div class="row justify-content-center">
+                <div class="col-md-5">
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>White Sauce Pasta</div>
+                    <span class="text-warning fw-bold">₹ 280</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Red Sauce Pasta</div>
+                    <span class="text-warning fw-bold">₹ 260</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Pasta Alfredo</div>
+                    <span class="text-warning fw-bold">₹ 300</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Cheese Garlic Pasta</div>
+                    <span class="text-warning fw-bold">₹ 290</span>
+                  </div>
+                </div>
+                <div class="col-md-5">
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Penne Arrabbiata</div>
+                    <span class="text-warning fw-bold">₹ 240</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Pasta Primavera</div>
+                    <span class="text-warning fw-bold">₹ 270</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Spaghetti Aglio Olio</div>
+                    <span class="text-warning fw-bold">₹ 250</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Pesto Pasta</div>
+                    <span class="text-warning fw-bold">₹ 320</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mains Section -->
+          <div
+            class="bg-warning bg-opacity-10 py-5 rounded menu-section"
+            id="mains-section"
+            style="display: none"
+          >
+            <div class="container">
+              <h2 class="text-center fw-bold mb-3">Main Courses</h2>
+              <p class="text-center text-muted mb-5">
+                <strong>Hearty and flavorful main dishes</strong>
+              </p>
+              <div class="row justify-content-center">
+                <div class="col-md-5">
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Paneer Butter Masala</div>
+                    <span class="text-warning fw-bold">₹ 320</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Veg Biryani</div>
+                    <span class="text-warning fw-bold">₹ 280</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Palak Paneer</div>
+                    <span class="text-warning fw-bold">₹ 300</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Malai Kofta</div>
+                    <span class="text-warning fw-bold">₹ 340</span>
+                  </div>
+                </div>
+                <div class="col-md-5">
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Chana Masala</div>
+                    <span class="text-warning fw-bold">₹ 240</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Mixed Veg Curry</div>
+                    <span class="text-warning fw-bold">₹ 260</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Kadai Paneer</div>
+                    <span class="text-warning fw-bold">₹ 330</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Navratan Korma</div>
+                    <span class="text-warning fw-bold">₹ 350</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Juices Section -->
+          <div
+            class="bg-warning bg-opacity-10 py-5 rounded menu-section"
+            id="juices-section"
+            style="display: none"
+          >
+            <div class="container">
+              <h2 class="text-center fw-bold mb-3">Fresh Juices</h2>
+              <p class="text-center text-muted mb-5">
+                <strong>Freshly squeezed to refresh and energize</strong>
+              </p>
+              <div class="row justify-content-center">
+                <div class="col-md-5">
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Orange Juice</div>
+                    <span class="text-warning fw-bold">₹ 120</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Apple Juice</div>
+                    <span class="text-warning fw-bold">₹ 130</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Pineapple Juice</div>
+                    <span class="text-warning fw-bold">₹ 140</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Carrot Juice</div>
+                    <span class="text-warning fw-bold">₹ 110</span>
+                  </div>
+                </div>
+                <div class="col-md-5">
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Watermelon Juice</div>
+                    <span class="text-warning fw-bold">₹ 110</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Mixed Fruit Juice</div>
+                    <span class="text-warning fw-bold">₹ 150</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Mosambi Juice</div>
+                    <span class="text-warning fw-bold">₹ 100</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Beetroot Juice</div>
+                    <span class="text-warning fw-bold">₹ 130</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Smoothies Section -->
+          <div
+            class="bg-warning bg-opacity-10 py-5 rounded menu-section"
+            id="smoothies-section"
+            style="display: none"
+          >
+            <div class="container">
+              <h2 class="text-center fw-bold mb-3">Smoothies</h2>
+              <p class="text-center text-muted mb-5">
+                <strong>Creamy and nutritious blended delights</strong>
+              </p>
+              <div class="row justify-content-center">
+                <div class="col-md-5">
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Mango Smoothie</div>
+                    <span class="text-warning fw-bold">₹ 180</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Strawberry Smoothie</div>
+                    <span class="text-warning fw-bold">₹ 190</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Banana Smoothie</div>
+                    <span class="text-warning fw-bold">₹ 160</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Kiwi Smoothie</div>
+                    <span class="text-warning fw-bold">₹ 200</span>
+                  </div>
+                </div>
+                <div class="col-md-5">
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Mixed Berry Smoothie</div>
+                    <span class="text-warning fw-bold">₹ 200</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Chocolate Smoothie</div>
+                    <span class="text-warning fw-bold">₹ 170</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Papaya Smoothie</div>
+                    <span class="text-warning fw-bold">₹ 150</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Avocado Smoothie</div>
+                    <span class="text-warning fw-bold">₹ 220</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Desserts Section -->
+          <div
+            class="bg-warning bg-opacity-10 py-5 rounded menu-section"
+            id="desserts-section"
+            style="display: none"
+          >
+            <div class="container">
+              <h2 class="text-center fw-bold mb-3">Desserts</h2>
+              <p class="text-center text-muted mb-5">
+                <strong>Sweet endings to perfect your meal</strong>
+              </p>
+              <div class="row justify-content-center">
+                <div class="col-md-5">
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Gulab Jamun</div>
+                    <span class="text-warning fw-bold">₹ 120</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Rasmalai</div>
+                    <span class="text-warning fw-bold">₹ 140</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Chocolate Brownie</div>
+                    <span class="text-warning fw-bold">₹ 160</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Tiramisu</div>
+                    <span class="text-warning fw-bold">₹ 220</span>
+                  </div>
+                </div>
+                <div class="col-md-5">
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Ice Cream Sundae</div>
+                    <span class="text-warning fw-bold">₹ 180</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Gajar Ka Halwa</div>
+                    <span class="text-warning fw-bold">₹ 130</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Rasgulla</div>
+                    <span class="text-warning fw-bold">₹ 110</span>
+                  </div>
+                  <div
+                    class="d-flex justify-content-between align-items-center border-bottom py-2"
+                  >
+                    <div>Cheesecake</div>
+                    <span class="text-warning fw-bold">₹ 240</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-5 text-white" style="background-color: #3e2723">
+      <div class="container">
+        <div class="row justify-content-center text-center">
+          <div class="col-lg-8">
+            <h3 class="fw-bold text-warning mb-3">Mumbai Delight Cafe</h3>
+            <p class="mb-4">
+              Bringing the authentic taste of Mumbai to food lovers
+            </p>
+
+            <div class="mb-4">
+              <a href="#" class="text-white me-3 fs-4"
+                ><i class="fab fa-facebook"></i
+              ></a>
+              <a href="#" class="text-white me-3 fs-4"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" class="text-white fs-4"
+                ><i class="fab fa-twitter"></i
+              ></a>
+            </div>
+
+            <div class="border-top border-warning pt-4">
+              <p class="mb-0">
+                &copy; 2024, Mumbai Delight Cafe. All Rights Reserved.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JavaScript Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        // Explore Menu Button functionality
+        document
+          .getElementById("exploreMenuBtn")
+          .addEventListener("click", function () {
+            document.getElementById("menu-section").scrollIntoView({
+              behavior: "smooth",
+            });
+          });
+
+        const categoryButtons = document.querySelectorAll(".category-btn");
+        const menuSections = document.querySelectorAll(".menu-section");
+
+        function showMenuSection(category) {
+          menuSections.forEach((section) => {
+            section.style.display = "none";
+          });
+
+          const selectedSection = document.getElementById(
+            `${category}-section`
+          );
+          if (selectedSection) {
+            selectedSection.style.display = "block";
+          }
+
+          categoryButtons.forEach((button) => {
+            if (button.getAttribute("data-category") === category) {
+              button.classList.remove("btn-outline-warning");
+              button.classList.add("btn-warning", "active");
+            } else {
+              button.classList.remove("btn-warning", "active");
+              button.classList.add("btn-outline-warning");
+            }
+          });
+        }
+
+        categoryButtons.forEach((button) => {
+          button.addEventListener("click", function () {
+            const category = this.getAttribute("data-category");
+            showMenuSection(category);
+          });
+        });
+
+        showMenuSection("tea");
+      });
+    </script>
+  </body>
+</html>
